@@ -257,4 +257,4 @@ if __name__ == '__main__':  # If script is run directly
     # Get port number from environment variable or use 5000 as default
     port = int(os.environ.get("PORT", 5000))  # Get port from env or default
     # Run Flask app in debug mode on all interfaces with specified port
-    app.run(debug=True, host='0.0.0.0', port=port)  # Run the app
+    app.run(debug=False, host='0.0.0.0', port=port)  # Run the app
