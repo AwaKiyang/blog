@@ -41,7 +41,7 @@ gravatar = Gravatar(app,
 # CREATE DATABASE
 class Base(DeclarativeBase):  # Define base class for SQLAlchemy models
     pass
-app.config['SQLALCHEMY_DATABASE_URI'] =os.environ.get('DB_URI', 'sqlite:///posts.db' ) # Configure SQLite database URI
+app.config['SQLALCHEMY_DATABASE_URI'] =os.environ.get('database-1.c294aesyyq4x.us-east-1.rds.amazonaws.com', 'sqlite:///posts.db' ) # Configure SQLite database URI
 db = SQLAlchemy(model_class=Base)  # Create SQLAlchemy instance with custom base
 db.init_app(app)  # Bind database to Flask app
 
